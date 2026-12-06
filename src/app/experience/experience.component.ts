@@ -9,9 +9,18 @@ import { Experience, SubItem } from '../Util/types';
 export class ExperienceComponent {
   experienceArray: Experience[] = [
     {
+      company: 'OpsWerks',
+      position: 'Senior Software Engineer',
+      duration: 'August 2026 - Present',
+      items: [
+        'Created a fullstack web application that helps managers organize teams based on skills and workload, aligned with current operations requirements.',
+        'Created CI/CD pipelines to deploy web apps to EKS with GitOps.',
+      ],
+    },
+    {
       company: 'ELMO Software Inc.',
       position: 'Software Engineer',
-      duration: 'February 2026 - Present',
+      duration: 'February 2026 - July 2026',
       items: [
         'Add UK Taxation, Pension and Bank Account of employee to public APIs for Integration with ELMO Payroll.',
         'Contributed to MCP server creation with Oauth2 related features',
@@ -22,7 +31,7 @@ export class ExperienceComponent {
     {
       company: 'Samsung Research & Development Philippines (SRPH)',
       position: 'Engineer II',
-      duration: 'May 2023 - Feb 2026 (2yrs and 9 Months)',
+      duration: 'May 2023 - February 2026',
       items: [
         'Integrated AWS Key Generator service to an Admin Server to minimize AWS access.',
         'POC session update for every page change in one of our Admin Portal.',
@@ -42,7 +51,7 @@ export class ExperienceComponent {
     {
       company: 'Accenture Inc.',
       position: 'AI Engineering Analyst',
-      duration: 'June 2022 - May 2023 (11 Months)',
+      duration: 'May 2022 - May 2023',
       items: [
         'Facilitated knowledge transfer to associates and new team members with Git processes, tools, and technologies.',
         'Integrated Role-Based Access Control for the platform to be commercialized and added usage tracking in the platform.',
@@ -58,7 +67,7 @@ export class ExperienceComponent {
     {
       company: 'Accenture Inc.',
       position: 'Associate Software Engineer',
-      duration: 'Nov 2020 - June 2022 (1 yr and 7 Months)',
+      duration: 'November 2020 - May 2022',
       items: [
         'Attended 3 bootcamps (Analyst Bootcamp, Java Back-end bootcamp, AI Bootcamp).',
         'Facilitate and drive meetings during support calls with clients.',
