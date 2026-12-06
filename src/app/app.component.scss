@@ -1,4 +1,17 @@
 .full-view {
   background-color: #ffffff;
-  scroll-behavior: smooth;
+}
+
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 8px;
+  z-index: 2000;
+  padding: 8px 12px;
+  background: #1f160e;
+  color: #fff;
+
+  &:focus {
+    top: 8px;
+  }
 }

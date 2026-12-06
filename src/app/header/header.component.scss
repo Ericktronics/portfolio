@@ -112,11 +112,15 @@
       cursor: pointer;
       text-underline-offset: 5px;
       transition: transform 0.2s;
-      &:hover {
-        text-decoration: underline;
-        text-decoration-thickness: 1.5px;
-        text-decoration-color: #fff;
-        transform: scale(1.05);
+      @media (hover: hover) {
+        &:hover {
+          text-decoration: underline;
+          text-decoration-thickness: 1.5px;
+          text-decoration-color: #fff;
+          @media (prefers-reduced-motion: no-preference) {
+            transform: scale(1.05);
+          }
+        }
       }
       @include respond-to(sm) {
         font-size: 14px;

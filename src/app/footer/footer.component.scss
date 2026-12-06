@@ -3,7 +3,7 @@
 .footer {
   width: 100%;
   background: #9d8877;
-  color: #624e36;
+  color: #1f160e;
   padding: 16px 0 12px 0;
   font-size: 1rem;
   box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.05);
@@ -25,14 +25,15 @@
     margin: 8px 0;
 
     a {
-      color: #624e36;
+      color: #1f160e;
       text-decoration: none;
       font-weight: 500;
       transition: color 0.2s;
 
-      &:hover {
-        color: #a5593c;
-        text-decoration: underline;
+      @media (hover: hover) {
+        &:hover {
+          text-decoration: underline;
+        }
       }
     }
   }
@@ -41,21 +42,21 @@
     margin-top: 8px;
 
     a {
-      color: #624e36;
+      color: #1f160e;
       font-size: 0.95rem;
       text-decoration: none;
       transition: color 0.2s;
 
-      &:hover {
-        color: #a5593c;
-        text-decoration: underline;
+      @media (hover: hover) {
+        &:hover {
+          text-decoration: underline;
+        }
       }
     }
   }
 
   span {
     font-size: 0.95rem;
-    opacity: 0.85;
   }
 
   // Responsive styles

@@ -6,7 +6,6 @@
   padding: 0px 80px;
   justify-content: center;
   margin: 40px 0px;
-  scroll-behavior: smooth;
 
   // XL screens
   @include respond-to(xl) {
@@ -108,10 +107,15 @@
         font-weight: 500;
         transition: color 0.3s ease;
 
-        &:hover,
         &:focus {
           color: #a5593c;
           text-decoration: underline solid;
+        }
+        @media (hover: hover) {
+          &:hover {
+            color: #a5593c;
+            text-decoration: underline solid;
+          }
         }
       }
 

@@ -6,7 +6,6 @@
   margin: 40px 80px;
   padding: 0 140px;
   gap: 30px;
-  scroll-behavior: smooth;
 
   // Responsive layout
   @include respond-to(xl) { margin: 35px 60px; padding: 0 100px; gap: 25px; }
@@ -55,10 +54,15 @@
       @include respond-to(xxs) { padding: 1px 1px; }
     }
 
-    &__indivCon:hover {
-      box-shadow: 0 0 15px 4px #6f444f;
-      transform: scale(1.03);
-      transition: transform 0.35s, box-shadow 0.35s;
+    @media (hover: hover) {
+      &__indivCon:hover {
+        box-shadow: 0 0 15px 4px #6f444f;
+        transition: box-shadow 0.35s;
+        @media (prefers-reduced-motion: no-preference) {
+          transform: scale(1.03);
+          transition: transform 0.35s, box-shadow 0.35s;
+        }
+      }
     }
   }
 }

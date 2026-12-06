@@ -12,29 +12,33 @@
           {{ "I'm a Software Engineer with " + yoe + " years of experience" }}
         </p>
         <div class="home__sub__con__row__con__text__con__svg__row">
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            width="50"
-            height="50"
-            fill="currentColor"
-            class="bi bi-linkedin"
-            viewBox="0 0 16 16"
-            (click)="onSvgClick('linkedin')"
-          >
-            <path [attr.d]="linkedInPath" />
-          </svg>
+          <a class="home__sub__con__row__con__text__con__svg__row__social" href="https://www.linkedin.com/in/john-henrick-peralta-2b072b1a2/" target="_blank" rel="noopener" aria-label="LinkedIn profile">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="50"
+              height="50"
+              fill="currentColor"
+              class="bi bi-linkedin"
+              viewBox="0 0 16 16"
+              aria-hidden="true"
+            >
+              <path [attr.d]="linkedInPath" />
+            </svg>
+          </a>
 
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            width="50"
-            height="50"
-            fill="currentColor"
-            class="bi bi-github"
-            viewBox="0 0 16 16"
-            (click)="onSvgClick('github')"
-          >
-            <path [attr.d]="githubPath" />
-          </svg>
+          <a class="home__sub__con__row__con__text__con__svg__row__social" href="https://github.com/Ericktronics" target="_blank" rel="noopener" aria-label="GitHub profile">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="50"
+              height="50"
+              fill="currentColor"
+              class="bi bi-github"
+              viewBox="0 0 16 16"
+              aria-hidden="true"
+            >
+              <path [attr.d]="githubPath" />
+            </svg>
+          </a>
 
           <button
             type="button"

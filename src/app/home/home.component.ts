@@ -38,19 +38,8 @@ export class HomeComponent implements OnInit {
     this.yoe = +date.getFullYear() - startDate.year;
   }
 
-  onSvgClick(iconTittle: 'linkedin' | 'github' | 'resume') {
+  onSvgClick(iconTittle: 'resume') {
     switch (iconTittle) {
-      case 'linkedin':
-        window
-          .open(
-            'https://www.linkedin.com/in/john-henrick-peralta-2b072b1a2/',
-            '_blank'
-          )
-          ?.focus();
-        break;
-      case 'github':
-        window.open('https://github.com/Ericktronics', '_blank')?.focus();
-        break;
       case 'resume':
         let link = document.createElement('a');
         link.download = 'John Henrick Peralta Resume';
