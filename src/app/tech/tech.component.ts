@@ -81,7 +81,7 @@ export class TechComponent {
       name: 'Django',
     },
     {
-      url: '../../assets/icons/argo.svg',
+      url: '../../assets/icons/argo-cd.png',
       alt: 'Argo CD Logo',
       width: 80,
       height: 80,
